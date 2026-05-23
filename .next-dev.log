@@ -1,0 +1,128 @@
+
+> premium-site@0.1.0 dev
+> next dev --hostname 127.0.0.1
+
+▲ Next.js 16.2.6 (Turbopack)
+- Local:         http://127.0.0.1:3000
+- Network:       http://127.0.0.1:3000
+✓ Ready in 365ms
+
+ GET / 200 in 2.9s (next.js: 2.7s, application-code: 183ms)
+ GET / 200 in 335ms (next.js: 17ms, application-code: 319ms)
+ GET / 200 in 50ms (next.js: 17ms, application-code: 32ms)
+ GET / 200 in 43ms (next.js: 11ms, application-code: 32ms)
+ GET / 200 in 32ms (next.js: 9ms, application-code: 23ms)
+ GET / 200 in 40ms (next.js: 8ms, application-code: 32ms)
+ GET / 200 in 33ms (next.js: 11ms, application-code: 22ms)
+ GET / 200 in 31ms (next.js: 12ms, application-code: 19ms)
+✓ Compiled in 153ms
+ GET / 200 in 56ms (next.js: 35ms, application-code: 21ms)
+✓ Compiled in 117ms
+ GET / 200 in 64ms (next.js: 43ms, application-code: 21ms)
+✓ Compiled in 86ms
+ GET / 200 in 43ms (next.js: 29ms, application-code: 14ms)
+✓ Compiled in 52ms
+ GET / 200 in 51ms (next.js: 34ms, application-code: 17ms)
+ GET / 200 in 42ms (next.js: 28ms, application-code: 14ms)
+✓ Compiled in 57ms
+✓ Compiled in 52ms
+✓ Compiled in 54ms
+ GET / 200 in 52ms (next.js: 27ms, application-code: 26ms)
+ GET / 200 in 13ms (next.js: 1622µs, application-code: 11ms)
+✓ Compiled in 52ms
+ GET / 200 in 55ms (next.js: 30ms, application-code: 25ms)
+✓ Compiled in 34ms
+✓ Compiled in 84ms
+ GET / 200 in 118ms (next.js: 102ms, application-code: 16ms)
+ GET / 200 in 28ms (next.js: 17ms, application-code: 11ms)
+✓ Compiled in 68ms
+✓ Compiled in 44ms
+ GET / 200 in 62ms (next.js: 29ms, application-code: 33ms)
+ GET / 200 in 20ms (next.js: 2ms, application-code: 18ms)
+✓ Compiled in 79ms
+✓ Compiled in 39ms
+ GET / 200 in 63ms (next.js: 49ms, application-code: 14ms)
+ GET / 200 in 16ms (next.js: 1905µs, application-code: 14ms)
+✓ Compiled in 55ms
+ GET / 200 in 40ms (next.js: 27ms, application-code: 13ms)
+✓ Compiled in 37ms
+ GET / 200 in 39ms (next.js: 26ms, application-code: 13ms)
+✓ Compiled in 51ms
+ GET / 200 in 46ms (next.js: 28ms, application-code: 18ms)
+✓ Compiled in 75ms
+ GET / 200 in 52ms (next.js: 32ms, application-code: 20ms)
+✓ Compiled in 128ms
+✓ Compiled in 83ms
+ GET / 200 in 55ms (next.js: 30ms, application-code: 25ms)
+ GET / 200 in 14ms (next.js: 1853µs, application-code: 13ms)
+✓ Compiled in 35ms
+ GET / 200 in 43ms (next.js: 30ms, application-code: 13ms)
+✓ Compiled in 36ms
+ GET / 200 in 42ms (next.js: 27ms, application-code: 16ms)
+✓ Compiled in 46ms
+✓ Compiled in 42ms
+ GET / 200 in 59ms (next.js: 30ms, application-code: 28ms)
+ GET / 200 in 42ms (next.js: 32ms, application-code: 10ms)
+✓ Compiled in 34ms
+ GET / 200 in 12ms (next.js: 2ms, application-code: 10ms)
+✓ Compiled in 68ms
+✓ Compiled in 34ms
+ GET / 200 in 75ms (next.js: 54ms, application-code: 20ms)
+ GET / 200 in 35ms (next.js: 19ms, application-code: 16ms)
+✓ Compiled in 61ms
+✓ Compiled in 64ms
+ GET / 200 in 57ms (next.js: 29ms, application-code: 28ms)
+✓ Compiled in 208ms
+ GET / 200 in 65ms (next.js: 48ms, application-code: 17ms)
+ GET / 200 in 17ms (next.js: 1775µs, application-code: 15ms)
+ GET / 200 in 17ms (next.js: 1622µs, application-code: 16ms)
+ GET / 200 in 12ms (next.js: 1825µs, application-code: 10ms)
+✓ Compiled in 60ms
+✓ Compiled in 35ms
+ GET / 200 in 70ms (next.js: 52ms, application-code: 18ms)
+✓ Compiled in 44ms
+✓ Compiled in 53ms
+✓ Compiled in 35ms
+✓ Compiled in 67ms
+ GET / 200 in 49ms (next.js: 39ms, application-code: 11ms)
+ GET / 200 in 12ms (next.js: 1647µs, application-code: 11ms)
+ GET / 200 in 20ms (next.js: 5ms, application-code: 15ms)
+ GET / 200 in 19ms (next.js: 4ms, application-code: 15ms)
+ GET / 200 in 19ms (next.js: 5ms, application-code: 15ms)
+ GET / 200 in 44ms (next.js: 30ms, application-code: 14ms)
+✓ Compiled in 144ms
+✓ Compiled in 71ms
+✓ Compiled in 52ms
+ GET / 200 in 54ms (next.js: 34ms, application-code: 19ms)
+✓ Compiled in 46ms
+ GET / 200 in 47ms (next.js: 29ms, application-code: 17ms)
+✓ Compiled in 52ms
+✓ Compiled in 35ms
+ GET / 200 in 62ms (next.js: 43ms, application-code: 19ms)
+✓ Compiled in 41ms
+ GET / 200 in 96ms (next.js: 62ms, application-code: 34ms)
+ GET / 200 in 21ms (next.js: 2ms, application-code: 19ms)
+✓ Compiled in 176ms
+ GET / 200 in 44ms (next.js: 30ms, application-code: 15ms)
+✓ Compiled in 45ms
+✓ Compiled in 171ms
+ GET / 200 in 52ms (next.js: 38ms, application-code: 14ms)
+ GET / 200 in 15ms (next.js: 1482µs, application-code: 14ms)
+ GET / 200 in 16ms (next.js: 1752µs, application-code: 15ms)
+ GET / 200 in 11ms (next.js: 1564µs, application-code: 10ms)
+✓ Compiled in 123ms
+ GET / 200 in 41ms (next.js: 28ms, application-code: 13ms)
+✓ Compiled in 63ms
+✓ Compiled in 102ms
+ GET / 200 in 54ms (next.js: 31ms, application-code: 24ms)
+✓ Compiled in 47ms
+ GET / 200 in 67ms (next.js: 38ms, application-code: 29ms)
+✓ Compiled in 30ms
+ GET / 200 in 43ms (next.js: 27ms, application-code: 16ms)
+✓ Compiled in 53ms
+ GET / 200 in 46ms (next.js: 32ms, application-code: 14ms)
+✓ Compiled in 46ms
+ GET / 200 in 45ms (next.js: 28ms, application-code: 17ms)
+✓ Compiled in 46ms
+ GET / 200 in 51ms (next.js: 38ms, application-code: 12ms)
+[?25h
